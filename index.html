@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Expressions – Handcrafted Jewelry for the Modern Woman</title>
+  <meta name="description" content="Elegant Expressions offers luxury handcrafted jewelry for the modern woman with custom engraving options.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "var(--color-primary)",
+            secondary: "var(--color-secondary)",
+            accent: "var(--color-accent)",
+            white: "var(--color-white)",
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
+  <style>
+    :root {
+      --color-primary: #F5F0E6;
+      --color-secondary: #2C2B2A;
+      --color-accent: #D4AF37;
+      --color-white: #ffffff;
+      --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 15px rgba(0,0,0,0.15);
+      --radius-md: 0.5rem;
+      --radius-lg: 0.75rem;
+      --transition-medium: 0.3s ease;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--color-secondary);
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    *:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+    .button-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.5rem;
+      font-weight: 500;
+      color: #fff;
+      background-color: var(--color-accent);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      transition: var(--transition-medium);
+      min-height: 44px;
+    }
+    .button-primary:hover,
+    .button-primary:focus-visible {
+      background-color: #c79a0b;
+      box-shadow: var(--shadow-lg);
+    }
+    .card {
+      background-color: var(--color-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 1.5rem;
+    }
+    .input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: var(--radius-md);
+      background-color: #fff;
+      color: var(--color-secondary);
+      transition: var(--transition-medium);
+      min-height: 44px;
+    }
+    .input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 2px rgba(212,175,55,0.3);
+    }
+    .badge {
+      display: inline-block;
+      background-color: var(--color-accent);
+      color: var(--color-white);
+      padding: 0.25rem 0.5rem;
+      border-radius: var(--radius-md);
+      font-size: 0.75rem;
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slide-left {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slide-right {
+      from { opacity: 0; transform: translateX(30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .animate-fade-up {
+      animation: fade-up 0.6s cubic-bezier(0.25,0.8,0.25,1) forwards;
+    }
+    .animate-slide-left {
+      animation: slide-left 0.6s cubic-bezier(0.25,0.8,0.25,1) forwards;
+    }
+    .animate-slide-right {
+      animation: slide-right 0.6s cubic-bezier(0.25,0.8,0.25,1) forwards;
+    }
+    .max-h-0 {
+      max-height: 0;
+    }
+    .max-h-screen {
+      max-height: 100vh;
+    }
+    .transition-max-height {
+      transition: max-height 0.3s ease;
+    }
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+    .card {
+      transition: var(--transition-medium);
+    }
+    .section-hidden {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  </style>
+</head>
+<body class="bg-white text-[var(--color-secondary)]">
+  <a href="#main-content" class="sr-only focus:not-sr-only">Skip to content</a>
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-4 md:py-0">
+      <a href="#" class="text-2xl font-bold" aria-label="Elegant Expressions home">
+        <span class="text-[var(--color-secondary)]">Elegant</span><span class="text-[var(--color-accent)]">Expressions</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden md:flex gap-6">
+        <a href="#hero" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Home</a>
+        <a href="#about" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">About</a>
+        <a href="#collections" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Collections</a>
+        <a href="#testimonials" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Testimonials</a>
+        <a href="#personalization" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Personalize</a>
+        <a href="#contact" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="md:hidden flex items-center space-x-2" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+        <i data-lucide="menu" class="w-6 h-6 text-[var(--color-secondary)]"></i>
+      </button>
+    </div>
+    <div id="mobile-menu" class="overflow-hidden max-h-0 transition-max-height duration-300 ease-out md:hidden" aria-label="Mobile navigation">
+      <nav class="flex flex-col gap-4 p-4 bg-white">
+        <a href="#hero" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Home</a>
+        <a href="#about" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">About</a>
+        <a href="#collections" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Collections</a>
+        <a href="#testimonials" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Testimonials</a>
+        <a href="#personalization" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Personalize</a>
+        <a href="#contact" class="text-[var(--color-secondary)] hover:underline focus-visible:underline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="relative">
+    <!-- Hero Section -->
+    <section id="hero" class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-8 py-24 md:py-32 px-4 md:px-0" data-animate="fade-up">
+      <div class="md:w-1/2">
+        <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-secondary)] mb-6">Handcrafted Jewelry for the Modern Woman</h1>
+        <p class="text-[var(--color-text)] mb-6">Discover timeless pieces crafted with precision and passion.</p>
+        <a href="#collections" class="button-primary">Explore Collections</a>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://picsum.photos/600/600?random=1" alt="Elegant jewelry display" class="rounded-[var(--radius-lg)] shadow-md w-full max-w-sm object-cover">
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="max-w-7xl mx-auto flex flex-col md:flex-row items-center py-24 md:py-32 px-4 md:px-0 gap-8" data-animate="fade-up">
+      <div class="md:w-1/2">
+        <h2 class="text-2xl font-semibold text-[var(--color-secondary)] mb-4">Our Story</h2>
+        <p class="text-[var(--color-text)]">Founded in 2020, Elegant Expressions blends classic design with contemporary flair, delivering pieces that resonate with every woman’s unique style.</p>
+      </div>
+      <div class="md:w-1/2">
+        <img src="https://picsum.photos/600/600?random=2" alt="Artisan crafting jewelry" class="rounded-[var(--radius-lg)] shadow-md w-full object-cover">
+      </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="max-w-7xl mx-auto py-24 md:py-32 px-4 md:px-0" data-animate="fade-up">
+      <h2 class="text-3xl font-bold text-[var(--color-secondary)] text-center mb-12">Featured Collections</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="card hover:shadow-lg transition-shadow p-6">
+          <h3 class="text-xl font-semibold text-[var(--color-secondary)] mb-2">Eternal Elegance</h3>
+          <p class="text-[var(--color-text)] mb-4">A sleek line of minimalist gold pieces.</p>
+          <a href="#contact" class="text-[var(--color-accent)] hover:underline focus-visible:underline">Learn More</a>
+        </article>
+        <article class="card hover:shadow-lg transition-shadow p-6">
+          <h3 class="text-xl font-semibold text-[var(--color-secondary)] mb-2">Rose Radiance</h3>
+          <p class="text-[var(--color-text)] mb-4">Soft rose gold designs for everyday sparkle.</p>
+          <a href="#contact" class="text-[var(--color-accent)] hover:underline focus-visible:underline">Learn More</a>
+        </article>
+        <article class="card hover:shadow-lg transition-shadow p-6">
+          <h3 class="text-xl font-semibold text-[var(--color-secondary)] mb-2">Silver Symphony</h3>
+          <p class="text-[var(--color-text)] mb-4">Cool silver tones perfect for any occasion.</p>
+          <a href="#contact" class="text-[var(--color-accent)] hover:underline focus-visible:underline">Learn More</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="max-w-7xl mx-auto py-24 md:py-32 px-4 md:px-0" data-animate="fade-up">
+      <h2 class="text-3xl font-bold text-[var(--color-secondary)] text-center mb-12">What Our Clients Say</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <blockquote class="card bg-[var(--color-white)] p-6 shadow-md">
+          <p class="text-[var(--color-text)] mb-4">“Elegant Expressions captured my story perfectly. The custom engraving on my bracelet added a personal touch I’ll cherish forever.”</p>
+          <footer class="flex items-center space-x-3">
+            <img src="https://picsum.photos/48/48?random=11" alt="Portrait of Maya L." class="w-12 h-12 rounded-full">
+            <div>
+              <span class="font-semibold text-[var(--color-secondary)]">Maya L., New York</span>
+              <span class="block text-sm text-[var(--color-text)]">Fashion Blogger</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="card bg-[var(--color-white)] p-6 shadow-md">
+          <p class="text-[var(--color-text)] mb-4">“Elegant Expressions captured my story perfectly. The custom engraving on my bracelet added a personal touch I’ll cherish forever.”</p>
+          <footer class="flex items-center space-x-3">
+            <img src="https://picsum.photos/48/48?random=12" alt="Portrait of Jenna R." class="w-12 h-12 rounded-full">
+            <div>
+              <span class="font-semibold text-[var(--color-secondary)]">Jenna R., Seattle</span>
+              <span class="block text-sm text-[var(--color-text)]">Entrepreneur</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="card bg-[var(--color-white)] p-6 shadow-md">
+          <p class="text-[var(--color-text)] mb-4">“I love the minimalist aesthetic. The pieces are versatile enough for work and evenings out—truly timeless.”</p>
+          <footer class="flex items-center space-x-3">
+            <img src="https://picsum.photos/48/48?random=13" alt="Portrait of Sofia M." class="w-12 h-12 rounded-full">
+            <div>
+              <span class="font-semibold text-[var(--color-secondary)]">Sofia M., Chicago</span>
+              <span class="block text-sm text-[var(--color-text)]">Graphic Designer</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Personalization Section -->
+    <section id="personalization" class="max-w-7xl mx-auto py-24 md:py-32 px-4 md:px-0" data-animate="fade-up">
+      <div class="flex flex-col-reverse md:flex-row items-center gap-8">
+        <div class="md:w-1/2">
+          <h2 class="text-2xl font-bold text-[var(--color-secondary)] mb-4">Make It Yours</h2>
+          <p class="text-[var(--color-text)] mb-4">Add a personal touch to any piece. Choose from elegant fonts, select your own message, or work directly with our artisans to create a one‑of‑a‑kind design.</p>
+          <ul class="list-none space-y-2">
+            <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-[var(--color-accent)] mr-2"></i>Free engraving up to 20 characters</li>
+            <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-[var(--color-accent)] mr-2"></i>Choice of gold, rose gold, or silver</li>
+            <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-[var(--color-accent)] mr-2"></i>Rapid 3‑day turnaround</li>
+          </ul>
+          <a href="#contact" class="button-primary mt-6 inline-block">Start Your Design</a>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img src="https://picsum.photos/600/600?random=4" alt="Close‑up of a gold bracelet with engraved initials" class="rounded-[var(--radius-lg)] shadow-md w-full max-w-sm object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-7xl mx-auto py-24 md:py-32 px-4 md:px-0" data-animate="fade-up">
+      <h2 class="text-3xl font-bold text-[var(--color-secondary)] text-center mb-8">Get in Touch</h2>
+      <p class="text-center text-[var(--color-text)] mb-12 max-w-2xl mx-auto">
+        Have a question, want a custom piece, or need assistance? Our team is here to help you find the perfect expression of style.
+      </p>
+      <form id="contact-form" class="grid gap-6 max-w-xl mx-auto" novalidate>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="sr-only">Name</span>
+            <input type="text" name="name" class="input" placeholder="Your Name" required aria-required="true">
+          </label>
+          <label class="block">
+            <span class="sr-only">Email</span>
+            <input type="email" name="email" class="input" placeholder="you@example.com" required aria-required="true">
+          </label>
+        </div>
+        <label class="block">
+          <span class="sr-only">Phone (optional)</span>
+          <input type="tel" name="phone" class="input" placeholder="Phone (optional)">
+        </label>
+        <label class="block">
+          <span class="sr-only">Message</span>
+          <textarea name="message" class="input" placeholder="Your Message" rows="4" required aria-required="true"></textarea>
+        </label>
+        <button type="submit" class="button-primary w-full">Send Message</button>
+        <p id="form-status" class="sr-only"></p>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', !expanded);
+      mobileMenu.classList.toggle('max-h-0');
+      mobileMenu.classList.toggle('max-h-screen');
+    });
+
+    // Initialize icons
+    lucide.createIcons();
+
+    // IntersectionObserver for animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const animation = entry.target.dataset.animate;
+          if (animation === 'fade-up') entry.target.classList.add('animate-fade-up');
+          else if (animation === 'slide-left') entry.target.classList.add('animate-slide-left');
+          else if (animation === 'slide-right') entry.target.classList.add('animate-slide-right');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('[data-animate]').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Simple form handling (mock)
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.textContent = 'Thank you! Your message has been sent.';
+      status.classList.remove('sr-only');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
